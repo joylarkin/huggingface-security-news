@@ -2,7 +2,7 @@
 
 A collection of news articles and vendor security advisories about security incidents on **Hugging Face**: malicious models, malware hosted in repositories and datasets, abused Spaces, and hijacked accounts. It also includes research on vulnerabilities that affect people who download models from Hugging Face.
 
-Coverage starts in July 2025. The July 2026 breach of Hugging Face's internal systems is out of scope.
+Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's systems is out of scope.
 
 🟨 [Articles](#articles) · [Vendor Security Advisories](#vendor-security-advisories)    
 🗄️ [Browse the CSV File](huggingface-security-news.csv)
