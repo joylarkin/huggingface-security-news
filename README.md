@@ -13,6 +13,9 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 
 <!-- HEADLINES_START -->
 
+### 2026-12-24
+- [The Hacker News - Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure - December 24, 2026](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html?utm_source=huggingface-security-news)
+
 ### 2026-12-21
 - [The New Stack - Malicious Qwen4 model on Hugging Face targets coding agents - December 21, 2026](https://thenewstack.io/qwen4-hugging-face-malware/?utm_source=huggingface-security-news)
 
