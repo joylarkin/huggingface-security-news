@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Hugging Face Security News"
+type: dataset
+authors:
+  - family-names: Larkin
+    given-names: Joy
+repository-code: "https://github.com/joylarkin/huggingface-security-news"
+url: "https://github.com/joylarkin/huggingface-security-news"
+abstract: >
+  A collection of news articles and vendor security advisories about security incidents on Hugging Face.
+keywords:
+  - artificial intelligence
+  - hugging face
+  - hugging face security
+  - hugging face vulnerabilities
+  - hugging face malware
+  - ai supply chain security
+license: MIT
+date-released: "2026-12-22"
+preferred-citation:
+  type: software
+  title: "Hugging Face Security News"
+  authors:
+    - family-names: Larkin
+      given-names: Joy
+  url: "https://github.com/joylarkin/huggingface-security-news"
+  notes: "Please include the access date when citing the repository."
