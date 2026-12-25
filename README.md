@@ -42,6 +42,9 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 ### 2026-09-30
 - [CSO Online - Unsloth's model picker had a code-execution problem - September 30, 2026](https://www.csoonline.com/article/4228910/unsloths-model-picker-had-a-code-execution-problem-2.html?utm_source=huggingface-security-news)
 
+### 2026-09-02
+- [Cyber Security News - Hugging Face Flaw Lets Malicious AI Models Plant Python Code on User Systems - September 2, 2026](https://cybersecuritynews.com/hugging-face-flaw/?utm_source=huggingface-security-news)
+
 ### 2026-08-03
 - [The Hacker News - Hugging Face Diffusers Flaws Could Let Model Repositories Execute Arbitrary Code - August 3, 2026](https://thehackernews.com/2026/08/hugging-face-diffusers-flaws-could-let.html?utm_source=huggingface-security-news)
 
@@ -105,6 +108,7 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 * [Acronis Threat Research Unit - Poisoning the well: AI supply chain attacks on Hugging Face and OpenClaw - April 30, 2026](https://www.acronis.com/en/tru/posts/poisoning-the-well-ai-supply-chain-attacks-on-hugging-face-and-openclaw/?utm_source=huggingface-security-news)
 * [Resecurity - CVE-2026-25874: Hugging Face LeRobot Unauthenticated RCE via Pickle Deserialization - April 27, 2026](https://www.resecurity.com/en/blog/article/cve-2026-25874-hugging-face-lerobot-unauthenticated-rce-via-pickle-deserialization?utm_source=huggingface-security-news)
 * [JFrog - js-logger-pack Operator Turns Hugging Face into a Malware CDN and Exfiltration Backend - April 23, 2026](https://research.jfrog.com/post/hugging-face-exfil/?utm_source=huggingface-security-news)
+* [ICSE 2026 - A Large-Scale Empirical Study of Secret Key Leakage in Hugging Face Spaces - April 16, 2026](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/75/A-Large-Scale-Empirical-Study-of-Secret-Key-Leakage-in-Hugging-Face-Spaces?utm_source=huggingface-security-news)
 * [Sysdig - CVE-2026-39987 update: How attackers weaponized marimo to deploy a blockchain botnet via HuggingFace - April 15, 2026](https://www.sysdig.com/blog/cve-2026-39987-update-how-attackers-weaponized-marimo-to-deploy-a-blockchain-botnet-via-huggingface?utm_source=huggingface-security-news)
 * [Splunk - Trust at Inference Time: Investigating GGUF Model Templates at Scale - February 19, 2026](https://www.splunk.com/en_us/blog/security/gguf-llm-security-inference-time-poisoning-templates.html?utm_source=huggingface-security-news)
 * [Bitdefender - Android Trojan Campaign Uses Hugging Face Hosting for RAT Payload Delivery - January 29, 2026](https://www.bitdefender.com/en-us/blog/labs/android-trojan-campaign-hugging-face-hosting-rat-payload?utm_source=huggingface-security-news)
@@ -112,5 +116,6 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 * [Checkmarx - AI Model Confusion: An LLM/AI Model Supply Chain Attack - January 6, 2026](https://checkmarx.com/zero-post/hugs-from-strangers-ai-model-confusion-supply-chain-attack/?utm_source=huggingface-security-news)
 * [JFrog - PyTorch Users at Risk: Unveiling 3 Zero-Day PickleScan Vulnerabilities - December 2, 2025](https://jfrog.com/blog/unveiling-3-zero-day-vulnerabilities-in-picklescan/?utm_source=huggingface-security-news)
 * [Unit 42 Palo Alto Networks - Model Namespace Reuse: An AI Supply-Chain Attack Exploiting Model Name Trust - September 3, 2025](https://unit42.paloaltonetworks.com/model-namespace-reuse/?utm_source=huggingface-security-news)
+* [JFrog - Smolagents Local Python Sandbox Escape - September 3, 2025](https://research.jfrog.com/vulnerabilities/smolagents-local-python-sandbox-escape-jfsa-2025-001434277/?utm_source=huggingface-security-news)
 * [Pillar Security - LLM Backdoors at the Inference Level: The Threat of Poisoned Templates - July 9, 2025](https://www.pillar.security/blog/llm-backdoors-at-the-inference-level-the-threat-of-poisoned-templates?utm_source=huggingface-security-news)
 * [Rapid7 - From .pth to p0wned: Abuse of Pickle Files in AI Model Supply Chains - July 1, 2025](https://www.rapid7.com/blog/post/from-pth-to-p0wned-abuse-of-pickle-files-in-ai-model-supply-chains/?utm_source=huggingface-security-news)
