@@ -36,6 +36,9 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 ### 2026-11-17
 - [BleepingComputer - Researchers hijack Hugging Face account for popular Kokoro AI model - November 17, 2026](https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/?utm_source=huggingface-security-news)
 
+### 2026-11-11
+- [Transformer - Hugging Face appears to be hosting a load of models that could be used for cyber attacks - November 11, 2026](https://www.transformernews.ai/p/hugging-face-appears-to-be-hosting?r=1uqvhq&utm_source=huggingface-security-news)
+
 ### 2026-10-29
 - [BleepingComputer - Hugging Face malware campaign returns to hijack GPUs for crypto mining - October 29, 2026](https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/?utm_source=huggingface-security-news)
 
