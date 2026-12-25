@@ -71,6 +71,7 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 ## Vendor Security Advisories
 
 * [JFrog - Hugging Face's Commit History Exposed an Attacker's AI Infrastructure Testing Lab - December 23, 2026](https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/?utm_source=huggingface-security-news)
+* [Quesma - I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent - December 23, 2026](https://quesma.com/blog/gguf-backdoor/?utm_source=huggingface-security-news)
 * [Quesma - We backdoored an open-weight model in a day - December 23, 2026](https://quesma.com/blog/backdooring-open-weight-models/?utm_source=huggingface-security-news)
 * [Kaspersky Securelist - Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution - December 16, 2026](https://securelist.com/python-pickle-exploitation/122317/?utm_source=huggingface-security-news)
 * [JFrog - Agent Takeout: Hugging Face Model Delivers a RAT and Monero Miner Exclusively to Agents - December 15, 2026](https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/?utm_source=huggingface-security-news)
