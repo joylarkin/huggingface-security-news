@@ -4,6 +4,8 @@ A collection of news articles and vendor security advisories about security inci
 
 Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's systems is out of scope.
 
+* Related: [Open-Weight AI Security News](https://github.com/joylarkin/open-weight-ai-security-news)
+
 🟨 [Articles](#articles) · [Vendor Security Advisories](#vendor-security-advisories)    
 🗄️ [Browse the CSV File](huggingface-security-news.csv)
 
@@ -37,6 +39,12 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 ### 2026-10-29
 - [BleepingComputer - Hugging Face malware campaign returns to hijack GPUs for crypto mining - October 29, 2026](https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/?utm_source=huggingface-security-news)
 
+### 2026-09-30
+- [CSO Online - Unsloth's model picker had a code-execution problem - September 30, 2026](https://www.csoonline.com/article/4228910/unsloths-model-picker-had-a-code-execution-problem-2.html?utm_source=huggingface-security-news)
+
+### 2026-08-03
+- [The Hacker News - Hugging Face Diffusers Flaws Could Let Model Repositories Execute Arbitrary Code - August 3, 2026](https://thehackernews.com/2026/08/hugging-face-diffusers-flaws-could-let.html?utm_source=huggingface-security-news)
+
 ### 2026-06-04
 - [CSO Online - Hugging Face Transformers RCE flaw enables stealthy compromise via AI model configs - June 4, 2026](https://www.csoonline.com/article/4181094/hugging-face-transformers-rce-flaw-enables-stealthy-compromise-via-ai-model-configs.html?utm_source=huggingface-security-news)
 
@@ -48,6 +56,9 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 
 ### 2026-05-08
 - [The Next Web - Hugging Face and ClawHub compromised with hundreds of malicious AI models and agent skills as supply chain attacks target AI infrastructure - May 8, 2026](https://thenextweb.com/news/hugging-face-clawhub-malware-ai-supply-chain?utm_source=huggingface-security-news)
+
+### 2026-04-28
+- [The Hacker News - Critical Unpatched Flaw Leaves Hugging Face LeRobot Open to Unauthenticated RCE - April 28, 2026](https://thehackernews.com/2026/04/critical-cve-2026-25874-leaves-hugging.html?utm_source=huggingface-security-news)
 
 ### 2026-04-16
 - [BleepingComputer - Hackers exploit Marimo flaw to deploy NKAbuse malware from Hugging Face - April 16, 2026](https://www.bleepingcomputer.com/news/security/hackers-exploit-marimo-flaw-to-deploy-nkabuse-malware-from-hugging-face/?utm_source=huggingface-security-news)
@@ -63,6 +74,9 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 
 ### 2025-09-04
 - [Daily CyberSecurity - A Critical Flaw Is Exposing the AI Supply Chain to "Model Namespace Reuse" Attacks - September 4, 2025](https://securityonline.info/a-critical-flaw-is-exposing-the-ai-supply-chain-to-model-namespace-reuse-attacks/?utm_source=huggingface-security-news)
+
+### 2025-07-17
+- [BleepingComputer - LameHug malware uses AI LLM to craft Windows data-theft commands in real-time - July 17, 2025](https://www.bleepingcomputer.com/news/security/lamehug-malware-uses-ai-llm-to-craft-windows-data-theft-commands-in-real-time/?utm_source=huggingface-security-news)
 
 <!-- HEADLINES_END -->
 
@@ -81,17 +95,21 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 * [JFrog - The Agent That Robbed Itself: an AI-Driven Hugging Face Malware Campaign Leaks Its Own Operator - November 24, 2026](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/?utm_source=huggingface-security-news)
 * [Aikido - Attackers use Hugging Face's AI to make phishing pages - November 24, 2026](https://www.aikido.dev/blog/hugging-face-phishing-pages?utm_source=huggingface-security-news)
 * [Pluto Security - Load/Mine: A Hugging Face Malware Campaign Returns After Takedown - October 29, 2026](https://pluto.security/blog/hugging-face-malware-campaign-load-mine/?utm_source=huggingface-security-news)
+* [Pillar Security - Look, Don't Load: Model Inspection in Unsloth Studio Leads to Critical Arbitrary Code Execution - September 29, 2026](https://www.pillar.security/blog/look-dont-load-model-inspection-in-unsloth-studio-leads-to-critical-arbitrary-code-execution?utm_source=huggingface-security-news)
 * [CERT/CC - Hugging Face Transformers library writes remote code to disk prior to consent check - September 1, 2026](https://www.kb.cert.org/vuls/id/456290?utm_source=huggingface-security-news)
+* [Zafran - FaceHugger: Vulnerabilities in Hugging Face Diffusers open door to supply chain attacks on enterprise AI - July 27, 2026](https://www.zafran.io/resources/facehugger-vulnerabilities-in-hugging-face-diffusers-open-door-to-supply-chain-attacks-on-enterprise-ai?utm_source=huggingface-security-news)
 * [Pluto Security - Unauthenticated Remote Code Execution in HuggingFace Transformers via Config Injection - June 4, 2026](https://pluto.security/blog/unauthenticated-remote-code-execution-in-huggingface-transformers-via-config-injection/?utm_source=huggingface-security-news)
 * [OX Security - North Korean-Linked Threat Actor Targets Developers with New npm Infostealer RAT - May 20, 2026](https://www.ox.security/blog/north-korean-npm-infostealer-rat/?utm_source=huggingface-security-news)
 * [HiddenLayer - Tokenizer Tampering - May 11, 2026](https://www.hiddenlayer.com/research/tokenizer-tampering?utm_source=huggingface-security-news)
 * [HiddenLayer - Malware Found in Trending Hugging Face Repository "Open-OSS/privacy-filter" - May 7, 2026](https://www.hiddenlayer.com/research/malware-found-in-trending-hugging-face-repository-open-oss-privacy-filter?utm_source=huggingface-security-news)
 * [Acronis Threat Research Unit - Poisoning the well: AI supply chain attacks on Hugging Face and OpenClaw - April 30, 2026](https://www.acronis.com/en/tru/posts/poisoning-the-well-ai-supply-chain-attacks-on-hugging-face-and-openclaw/?utm_source=huggingface-security-news)
+* [Resecurity - CVE-2026-25874: Hugging Face LeRobot Unauthenticated RCE via Pickle Deserialization - April 27, 2026](https://www.resecurity.com/en/blog/article/cve-2026-25874-hugging-face-lerobot-unauthenticated-rce-via-pickle-deserialization?utm_source=huggingface-security-news)
 * [JFrog - js-logger-pack Operator Turns Hugging Face into a Malware CDN and Exfiltration Backend - April 23, 2026](https://research.jfrog.com/post/hugging-face-exfil/?utm_source=huggingface-security-news)
 * [Sysdig - CVE-2026-39987 update: How attackers weaponized marimo to deploy a blockchain botnet via HuggingFace - April 15, 2026](https://www.sysdig.com/blog/cve-2026-39987-update-how-attackers-weaponized-marimo-to-deploy-a-blockchain-botnet-via-huggingface?utm_source=huggingface-security-news)
 * [Splunk - Trust at Inference Time: Investigating GGUF Model Templates at Scale - February 19, 2026](https://www.splunk.com/en_us/blog/security/gguf-llm-security-inference-time-poisoning-templates.html?utm_source=huggingface-security-news)
 * [Bitdefender - Android Trojan Campaign Uses Hugging Face Hosting for RAT Payload Delivery - January 29, 2026](https://www.bitdefender.com/en-us/blog/labs/android-trojan-campaign-hugging-face-hosting-rat-payload?utm_source=huggingface-security-news)
 * [Unit 42 Palo Alto Networks - Remote Code Execution With Modern AI/ML Formats and Libraries - January 13, 2026](https://unit42.paloaltonetworks.com/rce-vulnerabilities-in-ai-python-libraries/?utm_source=huggingface-security-news)
+* [Checkmarx - AI Model Confusion: An LLM/AI Model Supply Chain Attack - January 6, 2026](https://checkmarx.com/zero-post/hugs-from-strangers-ai-model-confusion-supply-chain-attack/?utm_source=huggingface-security-news)
 * [JFrog - PyTorch Users at Risk: Unveiling 3 Zero-Day PickleScan Vulnerabilities - December 2, 2025](https://jfrog.com/blog/unveiling-3-zero-day-vulnerabilities-in-picklescan/?utm_source=huggingface-security-news)
 * [Unit 42 Palo Alto Networks - Model Namespace Reuse: An AI Supply-Chain Attack Exploiting Model Name Trust - September 3, 2025](https://unit42.paloaltonetworks.com/model-namespace-reuse/?utm_source=huggingface-security-news)
 * [Pillar Security - LLM Backdoors at the Inference Level: The Threat of Poisoned Templates - July 9, 2025](https://www.pillar.security/blog/llm-backdoors-at-the-inference-level-the-threat-of-poisoned-templates?utm_source=huggingface-security-news)
