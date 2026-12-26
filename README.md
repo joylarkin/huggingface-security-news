@@ -39,6 +39,12 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 ### 2026-11-11
 - [Transformer - Hugging Face appears to be hosting a load of models that could be used for cyber attacks - November 11, 2026](https://www.transformernews.ai/p/hugging-face-appears-to-be-hosting?r=1uqvhq&utm_source=huggingface-security-news)
 
+### 2026-11-09
+- [Daily CyberSecurity - PoC Published for Hugging Face Datasets RCE CVE-2026-57845 (CVSS 8.8) in Library With 38 Million Monthly Downloads - November 9, 2026](https://securityonline.info/hugging-face-datasets-rce-cve-2026-57845-poc/?utm_source=huggingface-security-news)
+
+### 2026-11-03
+- [Daily Security Review - Hugging Face Datasets Flaw Lets Malicious Pickle Files Run Code - November 3, 2026](https://dailysecurityreview.com/resources/hugging-face-datasets-flaw-lets-malicious-pickle-files-run-code/?utm_source=huggingface-security-news)
+
 ### 2026-10-29
 - [BleepingComputer - Hugging Face malware campaign returns to hijack GPUs for crypto mining - October 29, 2026](https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/?utm_source=huggingface-security-news)
 
@@ -106,6 +112,7 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 * [Pluto Security - Load/Mine: A Hugging Face Malware Campaign Returns After Takedown - October 29, 2026](https://pluto.security/blog/hugging-face-malware-campaign-load-mine/?utm_source=huggingface-security-news)
 * [Pillar Security - Look, Don't Load: Model Inspection in Unsloth Studio Leads to Critical Arbitrary Code Execution - September 29, 2026](https://www.pillar.security/blog/look-dont-load-model-inspection-in-unsloth-studio-leads-to-critical-arbitrary-code-execution?utm_source=huggingface-security-news)
 * [CERT/CC - Hugging Face Transformers library writes remote code to disk prior to consent check - September 1, 2026](https://www.kb.cert.org/vuls/id/456290?utm_source=huggingface-security-news)
+* [Zero Day Initiative - Hugging Face PyTorch Image Models checkpoint Deserialization of Untrusted Data Remote Code Execution Vulnerability - July 30, 2026](https://www.zerodayinitiative.com/advisories/ZDI-26-523/?utm_source=huggingface-security-news)
 * [Zafran - FaceHugger: Vulnerabilities in Hugging Face Diffusers open door to supply chain attacks on enterprise AI - July 27, 2026](https://www.zafran.io/resources/facehugger-vulnerabilities-in-hugging-face-diffusers-open-door-to-supply-chain-attacks-on-enterprise-ai?utm_source=huggingface-security-news)
 * [ThreatDown - ThreatDown Research: Guardrail-Free AI Has Gone Mainstream, Fueling a New Era of Cybercrime - July 21, 2026](https://www.threatdown.com/press/releases/threatdown-research-guardrail-free-ai-has-gone-mainstream-fueling-a-new-era-of-cybercrime/?utm_source=huggingface-security-news)
 * [Pluto Security - Unauthenticated Remote Code Execution in HuggingFace Transformers via Config Injection - June 4, 2026](https://pluto.security/blog/unauthenticated-remote-code-execution-in-huggingface-transformers-via-config-injection/?utm_source=huggingface-security-news)
@@ -122,6 +129,7 @@ Coverage starts in July 2025. The July 2026 OpenAI breach of Hugging Face's syst
 * [arXiv - An Empirical Study on Remote Code Execution in Machine Learning Model Hosting Ecosystems - January 20, 2026](https://arxiv.org/abs/2601.14163?utm_source=huggingface-security-news)
 * [Unit 42 Palo Alto Networks - Remote Code Execution With Modern AI/ML Formats and Libraries - January 13, 2026](https://unit42.paloaltonetworks.com/rce-vulnerabilities-in-ai-python-libraries/?utm_source=huggingface-security-news)
 * [Checkmarx - AI Model Confusion: An LLM/AI Model Supply Chain Attack - January 6, 2026](https://checkmarx.com/zero-post/hugs-from-strangers-ai-model-confusion-supply-chain-attack/?utm_source=huggingface-security-news)
+* [Zero Day Initiative - (0Day) Hugging Face Accelerate Deserialization of Untrusted Data Remote Code Execution Vulnerability - December 18, 2025](https://www.zerodayinitiative.com/advisories/ZDI-25-1140/?utm_source=huggingface-security-news)
 * [JFrog - PyTorch Users at Risk: Unveiling 3 Zero-Day PickleScan Vulnerabilities - December 2, 2025](https://jfrog.com/blog/unveiling-3-zero-day-vulnerabilities-in-picklescan/?utm_source=huggingface-security-news)
 * [Unit 42 Palo Alto Networks - Model Namespace Reuse: An AI Supply-Chain Attack Exploiting Model Name Trust - September 3, 2025](https://unit42.paloaltonetworks.com/model-namespace-reuse/?utm_source=huggingface-security-news)
 * [JFrog - Smolagents Local Python Sandbox Escape - September 3, 2025](https://research.jfrog.com/vulnerabilities/smolagents-local-python-sandbox-escape-jfsa-2025-001434277/?utm_source=huggingface-security-news)
